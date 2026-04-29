@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="header">
+      <div>
+        <h2 id="greeting"></h2>
+        <p>Your health overview for today</p>
+      </div>
+      <button onclick="logout()">Logout</button>
+    </div>
+
+    <div class="actions">
+      <button onclick="goToLog()">+ Log Activity</button>
+      <button onclick="goToProgress()">View Progress</button>
+
+      <button onclick="goToProfile()">Profile</button>
+      <button onclick="goToGoals()">Goals</button>
+      <button onclick="goToHistory()">History</button>
+      <button onclick="goToInsights()">Insights</button>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <h4>Heart Rate</h4>
+        <p>72 bpm</p>
+      </div>
+
+      <div class="card">
+        <h4>Sleep</h4>
+        <p>7.4 hrs</p>
+      </div>
+
+      <div class="card">
+        <h4>Hydration</h4>
+        <p id="water">0 L</p>
+      </div>
+
+      <div class="card">
+        <h4>Calories</h4>
+        <p id="calories">0 kcal</p>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

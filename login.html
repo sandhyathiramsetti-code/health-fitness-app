@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>VitalSync Auth</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-body">
+
+<div class="auth-container">
+  <h2 id="formTitle">Login</h2>
+
+  <input type="email" id="email" placeholder="Email" />
+  <input type="password" id="password" placeholder="Password" />
+
+  <button onclick="handleAuth()" id="authBtn">Login</button>
+
+  <p id="toggleText">
+    Don't have an account? <span onclick="toggleMode()">Sign Up</span>
+  </p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

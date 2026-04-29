@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Profile</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<button class="back-btn" onclick="goBack()">← Back</button>
+
+<div class="container">
+  
+  <h2>Health Profile</h2>
+
+  <form onsubmit="saveProfile(event)" class="form-grid">
+    <input type="number" id="age" placeholder="Age" required><br>
+    <input type="number" id="weight" placeholder="Weight (kg)" required><br>
+    <input type="number" id="height" placeholder="Height (cm)" required><br>
+
+    <button class="save-btn" type="submit">Save Profile</button>
+  </form>
+
+  <div id="bmiResult"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

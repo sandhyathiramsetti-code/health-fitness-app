@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Log Activity</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button class="back-btn" onclick="window.location='dashboard.html'">Back to Dashboard</button>
+
+<div class="container">
+  <h2>Log Today's Activity</h2>
+
+  <form onsubmit="saveActivity(event)">
+
+  <div class="form-grid">
+    <input type="number" placeholder="Steps" id="steps">
+    <input type="number" placeholder="Calories Burned" id="calories">
+    <input type="number" placeholder="Water (ml)" id="water">
+    <input type="text" placeholder="Workout Type" id="workoutType">
+
+    <input type="number" placeholder="Duration (min)" id="duration">
+
+    <select id="intensity">
+      <option>Select Intensity</option>
+      <option>Low</option>
+      <option>Medium</option>
+      <option>High</option>
+    </select>
+
+    <textarea placeholder="Notes" id="notes"></textarea>
+  </div>
+
+  <button type="submit" class="save-btn">Save Activity</button>
+
+</form>
+  
+</div>
+<script src="script.js"></script>
+</body>
+</html>
